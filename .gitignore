@@ -1,0 +1,22 @@
+# Python
+_pycache_/
+*.py[cod]
+
+# Virtual Environment
+venv/
+
+# Model files
+models/*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
